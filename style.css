@@ -1,43 +1,44 @@
 body { background-color: #f0f2f5; font-family: sans-serif; display: flex; justify-content: center; padding: 0; margin: 0; }
-.container { width: 100%; max-width: 500px; margin-top: 20px; }
-h1 { text-align: center; color: #1877f2; }
+.container { width: 100%; max-width: 500px; padding: 10px; box-sizing: border-box; }
+h1 { text-align: center; color: #1877f2; font-size: 22px; margin-bottom: 15px; }
 
 /* タブ */
-.tab-group { display: flex; background: #e4e6eb; border-radius: 10px; padding: 5px; margin-bottom: 20px; }
-.tab-btn { flex: 1; padding: 10px; border: none; border-radius: 8px; background: transparent; color: #65676b; font-weight: bold; cursor: pointer; }
+.tab-group { display: flex; background: #e4e6eb; border-radius: 10px; padding: 5px; margin-bottom: 15px; }
+.tab-btn { flex: 1; padding: 12px; border: none; border-radius: 8px; background: transparent; color: #65676b; font-weight: bold; cursor: pointer; }
 .tab-btn.active { background: white; color: #1877f2; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
 
 /* ランプ */
-.status-dashboard { display: flex; justify-content: space-around; background: white; padding: 15px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); }
-.user-status { display: flex; align-items: center; gap: 8px; font-weight: bold; color: #65676b; }
-.lamp { width: 12px; height: 12px; border-radius: 50%; background-color: #bcc0c4; display: inline-block; }
+.status-dashboard { display: flex; justify-content: space-around; background: white; padding: 15px; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); }
+.user-status { display: flex; align-items: center; gap: 6px; font-weight: bold; color: #4b4f56; font-size: 14px; }
+.lamp { width: 12px; height: 12px; border-radius: 50%; background-color: #bcc0c4; }
 .user-status.online .lamp { background-color: #42b72a; box-shadow: 0 0 8px #42b72a; }
 .user-status.away .lamp { background-color: #f57c00; box-shadow: 0 0 8px #f57c00; }
 
 /* フォーム */
-.status-form { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); margin-bottom: 20px; }
-select, input[type="text"] { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
-.sub-btn { width: 100%; background: #f0f2f5; border: none; padding: 8px; border-radius: 6px; margin-bottom: 10px; cursor: pointer; }
+.status-form { background: white; padding: 15px; border-radius: 12px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); margin-bottom: 15px; }
+select, input[type="text"] { width: 100%; padding: 12px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; font-size: 16px; }
+.sub-btn { width: 100%; background: #f0f2f5; border: none; padding: 10px; border-radius: 8px; margin-bottom: 10px; color: #65676b; font-weight: bold; }
 #imagePreview img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
 .btn-group { display: flex; gap: 10px; }
-#homeBtn { flex: 1; background: #1877f2; color: white; border: none; padding: 12px; border-radius: 6px; font-weight: bold; cursor: pointer; }
-#awayBtn { flex: 1; background: #e4e6eb; color: #4b4f56; border: none; padding: 12px; border-radius: 6px; font-weight: bold; cursor: pointer; }
+#homeBtn, #awayBtn { flex: 1; border: none; padding: 14px; border-radius: 8px; font-weight: bold; font-size: 16px; cursor: pointer; }
+#homeBtn { background: #1877f2; color: white; }
+#awayBtn { background: #e4e6eb; color: #4b4f56; }
 
-/* 掲示板カード */
-.status-card { background: white; border-radius: 8px; padding: 15px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); margin-bottom: 15px; }
-.card-header { display: flex; justify-content: space-between; align-items: center; }
+/* 投稿カード */
+.status-card { background: white; border-radius: 12px; padding: 15px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); margin-bottom: 12px; }
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
 .user-icon { width: 35px; height: 35px; background: #e4e6eb; border-radius: 50%; display: flex; justify-content: center; align-items: center; color: #888; }
-.name { font-weight: bold; }
+.name { font-weight: bold; font-size: 15px; }
 .time { font-size: 11px; color: #65676b; }
-.status-text { font-size: 16px; font-weight: bold; margin: 10px 0; }
+.status-text { font-size: 17px; font-weight: bold; margin-bottom: 5px; }
 .posted-image { width: 100%; border-radius: 8px; margin-top: 10px; }
-.delete-btn { color: #ced0d4; cursor: pointer; }
-.delete-btn:hover { color: #f02849; }
+.delete-btn { color: #ced0d4; cursor: pointer; padding: 5px; }
 
 /* チャット */
-.chat-box { height: 300px; overflow-y: auto; background: #f0f2f5; border-radius: 8px; padding: 10px; display: flex; flex-direction: column; gap: 10px; margin-bottom: 10px; }
-.message { max-width: 80%; padding: 8px 12px; border-radius: 18px; font-size: 14px; }
+.chat-box { height: 400px; overflow-y: auto; background: #f0f2f5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.message { max-width: 80%; padding: 10px 14px; border-radius: 18px; font-size: 15px; line-height: 1.4; }
 .my-msg { align-self: flex-end; background: #0084ff; color: white; }
-.other-msg { align-self: flex-start; background: #e4e6eb; }
-.chat-input-area { display: flex; gap: 5px; }
-#sendChatBtn { background: #0084ff; color: white; border: none; width: 40px; border-radius: 50%; }
+.other-msg { align-self: flex-start; background: #e4e6eb; color: black; }
+.chat-input-area { display: flex; gap: 10px; margin-top: 10px; }
+#chatInput { flex: 1; border-radius: 20px; border: 1px solid #ddd; padding: 10px 15px; outline: none; }
+#sendChatBtn { background: #0084ff; color: white; border: none; width: 45px; height: 45px; border-radius: 50%; cursor: pointer; }
