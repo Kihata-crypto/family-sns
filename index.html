@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>家族の連絡板 | Family SNS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🏠 家族の連絡板</h1>
+
+        <div class="tab-group">
+            <button id="tab-status" class="tab-btn active"><i class="fas fa-user-check"></i> 在宅確認</button>
+            <button id="tab-chat" class="tab-btn"><i class="fas fa-comments"></i> 家族チャット</button>
+        </div>
+
+        <div id="status-mode-content">
+            <div class="status-dashboard">
+                <div class="user-status" id="status-祖母"><span class="lamp"></span> 祖母</div>
+                <div class="user-status" id="status-母"><span class="lamp"></span> 母</div>
+                <div class="user-status" id="status-姉"><span class="lamp"></span> 姉</div>
+                <div class="user-status" id="status-弟"><span class="lamp"></span> 弟</div>
+            </div>
+
+            <div class="status-form">
+                <select id="nameSelect">
+                    <option value="祖母">👵 祖母</option>
+                    <option value="母">👩 母</option>
+                    <option value="姉" selected>👩‍🦰 姉</option>
+                    <option value="弟">👦 弟</option>
+                </select>
+                <input type="text" id="commentInput" placeholder="今なにしてる？">
+                
+                <input type="file" id="imageInput" accept="image/*" style="display: none;">
+                <button id="photoBtn" type="button" class="sub-btn"><i class="fas fa-camera"></i> 写真を追加</button>
+                <div id="imagePreview" style="display: none;"><img id="previewImg" src=""></div>
+
+                <div class="btn-group">
+                    <button id="homeBtn"><i class="fas fa-home"></i> 在宅</button>
+                    <button id="awayBtn"><i class="fas fa-walking"></i> 外出中</button>
+                </div>
+            </div>
+
+            <div id="displayArea"><p class="empty-msg">まだ投稿がありません</p></div>
+        </div>
+
+        <div id="chat-mode-content" style="display: none;">
+            <div class="chat-section">
+                <h3><i class="fas fa-comments"></i> リアルタイムチャット</h3>
+                <div id="chatBox" class="chat-box"><p class="system-msg">会話を始めましょう</p></div>
+                <div class="chat-input-area">
+                    <input type="text" id="chatInput" placeholder="メッセージを入力...">
+                    <button id="sendChatBtn"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
